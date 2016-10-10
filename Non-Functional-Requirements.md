@@ -1,3 +1,4 @@
 Here is a list of the non-functional requirements:
-   * Our app should run on Android devices.
+   * App should run on Android devices.
    * Classes should be documented using standard JavaDoc format.
+   * App should be usable anywhere on Calvin's campus.
