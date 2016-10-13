@@ -1,0 +1,1 @@
+As a user I want to receive my target's targets after i've assassinated him/her.
