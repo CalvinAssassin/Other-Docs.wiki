@@ -1,4 +1,4 @@
-`<pre>
+<pre>
 CREATE TABLE Game (
 	gameID SERIAL PRIMARY KEY,
 	gameName varchar(50),
@@ -27,4 +27,4 @@ CREATE TABLE TargetMatches (
 	targetStartTime timestamp,
 	targetTimeoutTime timestamp
 );
-</pre>`
+</pre>
