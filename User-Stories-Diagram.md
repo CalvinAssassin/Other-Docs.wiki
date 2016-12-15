@@ -1,3 +1,3 @@
-![](http://i.imgur.com/V4IgcVX.png)
+![](http://i.imgur.com/OwqMmZq.png)
 
-(last updated 10-14-16)
+(last updated 12-15-16)
